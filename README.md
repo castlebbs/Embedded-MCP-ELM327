@@ -8,6 +8,8 @@ An embedded Model Context Protocol (MCP) server implementation for the W600 WiFi
 
 This was created as part of our submission for the Anthropic Gradio MCP's 1st Birthday hackathon: https://huggingface.co/spaces/MCP-1st-Birthday/Vehicle-Diagnostic-Assistant
 
+This repository covers MCP Server. The AI Agent, which we also developed as part of this hackathon is accessible here: [https://github.com/castlebbs/Embedded-MCP-ELM327](https://github.com/castlebbs/Vehicle-Diagnostic-Assistant)
+
 ## Overview
 
 This project implements an MCP server that runs directly on the W600 microcontroller. It also provides a ELM327 Driver, enabling vehicle diagnostic communication through the ELM327 OBD-II protocol. The server exposes MCP tools over HTTP, allowing AI assistants and other clients to query vehicle data, read diagnostic trouble codes (DTCs), and perform OBD-II operations wirelessly.
@@ -659,3 +661,4 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 - [ELM327 Command Reference](https://www.elmelectronics.com/wp-content/uploads/2016/07/ELM327DS.pdf)
 - [OBD-II PIDs](https://en.wikipedia.org/wiki/OBD-II_PIDs)
 - W600 SDK Documentation
+
