@@ -1,0 +1,46 @@
+# Object files
+*.o
+
+# Library archives (build artifacts)
+*.a
+
+# Binary files and firmware images
+*.bin
+*.elf
+*.img
+*.fls
+*.map
+*.gz
+
+# Build output directory
+Bin/wm_w600.*
+Bin/*_w600.*
+
+# Tools build artifacts
+Tools/GNU/*.bin
+Tools/GNU/*.elf
+Tools/GNU/*.map
+Tools/wm_tool
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependency files
+*.d
+*.dep
+
+# Debug files
+*.dbg
+
+# WiFi credentials (keep out of source control)
+App/wifi_credentials.h
